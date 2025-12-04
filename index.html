@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bharat Weekly - Online Magazine</title>
+    <style>
+        body { margin:0; font-family:Arial,sans-serif; background:#f3f4f7; }
+        header { background-image:url("https://images.pexels.com/photos/2619490/pexels-photo-2619490.jpeg"); background-size:cover; background-position:center; padding:40px 10px; text-align:center; color:white; text-shadow:1px 1px 3px #000; }
+        header h1 { margin:0 0 6px; font-size:34px; letter-spacing:1px; }
+        header p { margin:0; font-size:15px; }
+        .nav { background:#111827; text-align:center; padding:8px 0; }
+        .nav a { color:white; text-decoration:none; margin:0 16px; font-size:14px; }
+        .nav a:hover { text-decoration:underline; }
+        .container { width:90%; max-width:1000px; margin:18px auto; background:white; padding:14px; box-sizing:border-box; border-radius:6px; box-shadow:0 2px 6px rgba(0,0,0,0.05); }
+        h2 { margin:4px 0 10px; font-size:22px; color:#111827; }
+        h3 { margin:4px 0 6px; font-size:17px; color:#1f2933; }
+        p { font-size:14px; line-height:1.6; }
+        .featured { display:grid; grid-template-columns:2fr 1fr; gap:10px; align-items:stretch; }
+        .featured img { width:100%; height:180px; object-fit:cover; border-radius:4px; }
+        .badge { display:inline-block; font-size:11px; padding:2px 6px; background:#dc2626; color:white; border-radius:3px; margin-bottom:4px; }
+        .meta { font-size:12px; color:#6b7280; margin-top:3px; }
+        .topics { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-top:10px; }
+        .card { background:#f9fafb; border:1px solid #e5e7eb; border-radius:4px; padding:8px; }
+        .card img { width:100%; height:90px; object-fit:cover; border-radius:3px; margin-bottom:4px; }
+        .card a { font-size:13px; color:#2563eb; text-decoration:none; }
+        .card a:hover { text-decoration:underline; }
+        .small-meta { font-size:11px; color:#6b7280; }
+        .subscription { background:#eefce9; border:1px solid #bbf7d0; border-radius:4px; padding:10px; margin-top:8px; }
+        .subscription label { display:block; font-size:13px; margin:4px 0 2px; }
+        .subscription input, .subscription select { width:100%; padding:6px; font-size:13px; border:1px solid #cbd5e1; border-radius:3px; box-sizing:border-box; }
+        .subscription button { margin-top:8px; padding:7px 15px; font-size:13px; border:none; border-radius:3px; background:#16a34a; color:white; cursor:pointer; }
+        .subscription button:hover { background:#15803d; }
+        .sub-info { font-size:13px; color:#4b5563; margin-top:6px; }
+        .highlight { color:#dc2626; font-weight:bold; }
+        .tag-strip { font-size:12px; margin-top:6px; }
+        .tag-strip span { display:inline-block; margin:2px 4px 0 0; padding:2px 6px; border-radius:3px; background:#e5e7eb; }
+        footer { background:#111827; color:white; text-align:center; font-size:12px; padding:10px 0; margin-top:18px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Bharat Weekly</h1>
+        <p>India-focused stories on news, tech, culture and more</p>
+    </header>
+
+    <div class="nav">
+        <a href="#featured">Featured</a>
+        <a href="#topics">Topics</a>
+        <a href="#subscription">Subscribe</a>
+    </div>
+
+    <div class="container" id="featured">
+        <h2>Featured Article</h2>
+        <div class="featured">
+            <div>
+                <span class="badge">Top Story</span>
+                <h3>How UPI Changed Daily Life in Indian Cities</h3>
+                <p>From chai tapris in Mumbai to metros in Delhi, UPI has become the default way to pay. We explore how digital payments, QR codes and RBI guidelines shaped a new cashless culture in India.</p>
+                <p class="meta">Category: Technology &amp; Economy | By: Kavya Nair | Updated: Dec 2025</p>
+            </div>
+            <div>
+                <img src="https://images.pexels.com/photos/4968391/pexels-photo-4968391.jpeg" alt="UPI payment in India">
+            </div>
+        </div>
+        <div class="tag-strip">
+            <span>#UPI</span><span>#DigitalIndia</span><span>#RBI</span><span>#Startups</span>
+        </div>
+        <hr>
+    </div>
+
+    <div class="container" id="topics">
+        <h2>Latest by Topic</h2>
+        <div class="topics">
+            <div class="card">
+                <img src="https://images.pexels.com/photos/1138068/pexels-photo-1138068.jpeg" alt="Indian parliament">
+                <h3>Nation & Policy</h3>
+                <p>Key decisions from Parliament, state elections, schemes and policies that affect students and young professionals.</p>
+                <p class="small-meta">Today | New Delhi</p>
+                <a href="#">Read national stories</a>
+            </div>
+            <div class="card">
+                <img src="https://images.pexels.com/photos/3861958/pexels-photo-3861958.jpeg" alt="Indian tech office">
+                <h3>Technology & Careers</h3>
+                <p>IT jobs, AI, coding trends, startup news and campus placements from Indian engineering and management colleges.</p>
+                <p class="small-meta">This week | Bengaluru, Hyderabad</p>
+                <a href="#">Explore tech articles</a>
+            </div>
+            <div class="card">
+                <img src="https://images.pexels.com/photos/5946085/pexels-photo-5946085.jpeg" alt="Indian street food">
+                <h3>Life & Culture</h3>
+                <p>Festivals, cinema, OTT, travel, and food stories from across India, from small towns to big metros.</p>
+                <p class="small-meta">This week | Mumbai, Jaipur, Kochi</p>
+                <a href="#">View lifestyle pieces</a>
+            </div>
+            <div class="card">
+                <img src="https://images.pexels.com/photos/114296
